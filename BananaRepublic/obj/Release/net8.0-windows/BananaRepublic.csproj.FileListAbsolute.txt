@@ -1,0 +1,17 @@
+C:\Users\User\Documents\GitHub\BananaRepublic\BananaRepublic\bin\Release\net8.0-windows\BananaRepublic.exe
+C:\Users\User\Documents\GitHub\BananaRepublic\BananaRepublic\bin\Release\net8.0-windows\BananaRepublic.deps.json
+C:\Users\User\Documents\GitHub\BananaRepublic\BananaRepublic\bin\Release\net8.0-windows\BananaRepublic.runtimeconfig.json
+C:\Users\User\Documents\GitHub\BananaRepublic\BananaRepublic\bin\Release\net8.0-windows\BananaRepublic.dll
+C:\Users\User\Documents\GitHub\BananaRepublic\BananaRepublic\bin\Release\net8.0-windows\BananaRepublic.pdb
+C:\Users\User\Documents\GitHub\BananaRepublic\BananaRepublic\obj\Release\net8.0-windows\BananaRepublic.DnsCitizen.resources
+C:\Users\User\Documents\GitHub\BananaRepublic\BananaRepublic\obj\Release\net8.0-windows\BananaRepublic.csproj.GenerateResource.cache
+C:\Users\User\Documents\GitHub\BananaRepublic\BananaRepublic\obj\Release\net8.0-windows\BananaRepublic.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Documents\GitHub\BananaRepublic\BananaRepublic\obj\Release\net8.0-windows\BananaRepublic.AssemblyInfoInputs.cache
+C:\Users\User\Documents\GitHub\BananaRepublic\BananaRepublic\obj\Release\net8.0-windows\BananaRepublic.AssemblyInfo.cs
+C:\Users\User\Documents\GitHub\BananaRepublic\BananaRepublic\obj\Release\net8.0-windows\BananaRepublic.csproj.CoreCompileInputs.cache
+C:\Users\User\Documents\GitHub\BananaRepublic\BananaRepublic\obj\Release\net8.0-windows\BananaRepublic.sourcelink.json
+C:\Users\User\Documents\GitHub\BananaRepublic\BananaRepublic\obj\Release\net8.0-windows\BananaRepublic.dll
+C:\Users\User\Documents\GitHub\BananaRepublic\BananaRepublic\obj\Release\net8.0-windows\refint\BananaRepublic.dll
+C:\Users\User\Documents\GitHub\BananaRepublic\BananaRepublic\obj\Release\net8.0-windows\BananaRepublic.pdb
+C:\Users\User\Documents\GitHub\BananaRepublic\BananaRepublic\obj\Release\net8.0-windows\BananaRepublic.genruntimeconfig.cache
+C:\Users\User\Documents\GitHub\BananaRepublic\BananaRepublic\obj\Release\net8.0-windows\ref\BananaRepublic.dll
